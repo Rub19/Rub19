@@ -29,9 +29,9 @@
 
   <!-- ░░ CONNECT ░░ -->
   <p align="center">
-    <a href="https://www.twitch.tv/rub19off"><img src="https://api.iconify.design/bi:twitch.svg?color=%23AFA9EC" width="30" height="30" alt="Twitch" /></a>&nbsp;&nbsp;&nbsp;
-    <a href="https://store.steampowered.com/search/?developer=Rub19"><img src="https://api.iconify.design/bi:steam.svg?color=%23AFA9EC" width="30" height="30" alt="Steam" /></a>&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/Rub19"><img src="https://api.iconify.design/akar-icons:github-fill.svg?color=%23AFA9EC" width="30" height="30" alt="GitHub" /></a>
+    <a href="https://www.twitch.tv/rub19off"><img src="https://cdn.simpleicons.org/twitch/AFA9EC" width="30" height="30" alt="Twitch" /></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://store.steampowered.com/search/?developer=Rub19"><img src="https://cdn.simpleicons.org/steam/AFA9EC" width="30" height="30" alt="Steam" /></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/Rub19"><img src="https://cdn.simpleicons.org/github/AFA9EC" width="30" height="30" alt="GitHub" /></a>
   </p>
 
   <br/>
